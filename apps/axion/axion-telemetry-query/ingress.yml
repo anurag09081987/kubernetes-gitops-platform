@@ -1,0 +1,18 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: axion-telemetry-query-ingress
+spec:
+  ingressClassName: azure-application-gateway
+  rules:
+    - host: axion-telemetry-query.techanurag.in
+      http:
+        paths:
+        - path: "/"
+          pathType: Prefix
+          backend:
+            service:
+              name: axion-telemetry-query-svc
+              port:
+                number: 8000
+    

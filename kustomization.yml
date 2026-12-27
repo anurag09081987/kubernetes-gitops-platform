@@ -1,0 +1,10 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - apps/axion/namespace.yml
+  - apps/axion/axion-telemetry-query/deployment.yml
+  - apps/axion/axion-telemetry-query/service.yml
+  - apps/axion/axion-telemetry-query/ingress.yml
+  - apps/axion/axion-ui-menifest/deployment.yml
+  - apps/axion/axion-ui-menifest/service.yml
+  - apps/axion/axion-ui-menifest/ingress.yml
