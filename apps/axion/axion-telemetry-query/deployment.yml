@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: axion-telemetry-query
-        image: anuregistry.azurecr.io/axion-telemetry:616
+        image: anuregistry.azurecr.io/axion-telemetry:670
         ports:
         - containerPort: 8000
         resources:
