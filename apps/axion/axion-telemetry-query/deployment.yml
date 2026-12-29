@@ -26,13 +26,13 @@ spec:
             memory: "512Mi"
         startupProbe:
           httpGet:
-            path: /
+            path: /health
             port: 8000
           periodSeconds: 5
           failureThreshold: 30
         readinessProbe:
           httpGet:
-            path: /
+            path: /health
             port: 8000
           initialDelaySeconds: 5
           periodSeconds: 10
@@ -40,7 +40,7 @@ spec:
           failureThreshold: 3
         livenessProbe:
           httpGet:
-            path: /
+            path: /health
             port: 8000
           initialDelaySeconds: 15
           periodSeconds: 20
